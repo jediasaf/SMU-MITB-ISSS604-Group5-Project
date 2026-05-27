@@ -1,0 +1,10 @@
+start_date,end_date,scheme_name,ev_rebate_max,ves_a1_rebate,ves_a2_rebate,ves_b1_surcharge,ves_b2_surcharge,ves_c1_surcharge,ves_c2_surcharge,arf_floor,road_tax_rebate_pct,notes
+2013-01-01,2015-06-30,CEVS,30000,30000,15000,0,0,5000,15000,5000,0,Carbon Emissions-based Vehicle Scheme original
+2015-07-01,2017-12-31,CEVS_Revised,30000,30000,15000,0,0,10000,20000,5000,0,CEVS revised with higher surcharges
+2018-01-01,2020-12-31,VES,20000,20000,10000,0,0,10000,20000,5000,0,Vehicular Emissions Scheme - 5 pollutants
+2021-01-01,2021-12-31,VES_Enhanced_EEAI,45000,25000,15000,0,0,15000,25000,5000,0,Enhanced VES + EEAI launched. EEAI: 45% ARF cap $20000
+2022-01-01,2023-12-31,VES_Enhanced_EEAI,45000,25000,15000,0,0,15000,25000,0,20,ARF floor reduced to $0 for EVs. 20% road tax rebate for EVs
+2024-01-01,2024-12-31,VES_Enhanced_EEAI_Revised,40000,25000,15000,0,0,15000,25000,0,20,EEAI cap reduced to $15000. Tightened pollutant thresholds
+2025-01-01,2025-12-31,VES_Enhanced_EEAI_Revised,40000,25000,15000,0,0,15000,25000,0,20,Same as 2024. ~80% new car registrations are cleaner energy
+2026-01-01,2026-12-31,VES_EEAI_Final,30000,20000,10000,0,0,15000,25000,0,0,EEAI cap reduced to $7500. Hybrids lose VES rebates
+2027-01-01,2027-12-31,VES_Only,20000,20000,10000,0,0,15000,25000,5000,0,EEAI ends. Only VES rebates for EVs

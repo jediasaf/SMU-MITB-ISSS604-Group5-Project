@@ -1,0 +1,98 @@
+EV Demand Forecasting - Engineered Features
+==================================================
+
+LAG FEATURES:
+  - ev_new_reg_lag1
+  - ev_new_reg_lag2
+  - ev_new_reg_lag3
+  - ev_new_reg_lag6
+  - ev_new_reg_lag12
+  - ev_new_reg_lag9
+  - coe_cat_a_lag1
+  - coe_cat_a_lag2
+  - elec_tariff_lag1
+
+ROLLING FEATURES:
+  - ev_rolling_mean_3
+  - ev_rolling_std_3
+  - ev_rolling_min_3
+  - ev_rolling_max_3
+  - ev_rolling_mean_6
+  - ev_rolling_std_6
+  - ev_rolling_min_6
+  - ev_rolling_max_6
+  - ev_rolling_mean_12
+  - ev_rolling_std_12
+  - ev_rolling_min_12
+  - ev_rolling_max_12
+  - ev_ema_3
+  - ev_ema_6
+  - ev_ema_12
+  - ev_momentum_3
+  - ev_momentum_6
+
+TIME FEATURES:
+  - month_num
+  - quarter
+  - is_q4
+  - is_jan
+  - is_feb
+  - quarter_num
+  - year_num
+  - month_sin
+  - month_cos
+  - quarter_sin
+  - quarter_cos
+  - is_cny_period
+  - is_year_end
+  - is_q1
+  - is_mid_year
+  - time_trend
+  - years_since_2020
+  - months_since_policy_change
+  - eeai_x_years
+  - yearend_x_trend
+  - cny_x_trend
+  - eeai_x_yearend
+
+COE FEATURES:
+  - coe_cat_a
+  - coe_cat_b
+  - coe_cat_c
+  - coe_cat_d
+  - coe_cat_e
+  - coe_cat_a_scaled
+  - coe_cat_a_change
+  - coe_cat_a_pct_change
+  - coe_cat_a_ma3
+  - coe_cat_a_ma6
+  - coe_cat_a_std3
+  - coe_cat_a_vs_ma6
+  - coe_cat_a_lag1
+  - coe_cat_a_lag2
+  - eeai_x_coe
+  - high_coe
+  - eeai_x_high_coe
+
+POLICY FEATURES:
+  - ves_a1_rebate
+  - eeai_active
+  - enhanced_ves
+  - policy_regime
+  - months_since_policy_change
+  - eeai_x_coe
+  - eeai_x_high_coe
+  - eeai_x_time
+  - eeai_x_years
+  - eeai_x_yearend
+  - eeai_x_cny
+
+INTERACTION FEATURES:
+  - eeai_x_coe
+  - eeai_x_high_coe
+  - eeai_x_time
+  - eeai_x_years
+  - yearend_x_trend
+  - cny_x_trend
+  - eeai_x_yearend
+  - eeai_x_cny
