@@ -1,0 +1,4 @@
+scenario,total_demand,stations,weighted_dist
+Conservative (-16%),10848,40,12297.0
+Central,12914,47,15397.0
+Aggressive (+16%),14980,55,18824.0

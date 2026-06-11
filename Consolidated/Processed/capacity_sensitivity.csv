@@ -1,0 +1,48 @@
+station_pa,carpark,used_EVs,slack,status,shadow_price
+Yishun,Y21M,300.0,-0.0,BINDING (full),-0.16
+Yishun,Y2,300.0,-0.0,BINDING (full),-0.02
+Yishun,Y20,159.3,140.7,non-binding,0.0
+Yishun,Y16,300.0,-0.0,BINDING (full),-0.199
+Yishun,Y1,300.0,-0.0,BINDING (full),-0.003
+Hougang,HG88,296.2,3.8,non-binding,0.0
+Hougang,HG47,300.0,-0.0,BINDING (full),-0.44
+Hougang,HG68,300.0,-0.0,BINDING (full),-0.516
+Hougang,HG67,300.0,-0.0,BINDING (full),-0.112
+Hougang,HG63,300.0,-0.0,BINDING (full),-0.048
+Bishan,SM3,300.0,-0.0,BINDING (full),-0.293
+Bishan,SM2,300.0,-0.0,BINDING (full),-0.467
+Bishan,BE18,300.0,-0.0,BINDING (full),-0.656
+Bishan,SM1,211.7,88.3,non-binding,0.0
+Sengkang,S14L,191.0,109.0,non-binding,0.0
+Sengkang,S13L,300.0,-0.0,BINDING (full),-0.125
+Sengkang,SK59,300.0,-0.0,BINDING (full),-0.012
+Sengkang,HG3L,300.0,-0.0,BINDING (full),-0.001
+Sengkang,H3BL,300.0,-0.0,BINDING (full),-0.041
+Woodlands,W30,184.6,115.4,non-binding,0.0
+Woodlands,W23,300.0,-0.0,BINDING (full),-0.784
+Woodlands,W27,300.0,-0.0,BINDING (full),-0.017
+Woodlands,W29,300.0,-0.0,BINDING (full),-0.06
+Woodlands,W375,300.0,-0.0,BINDING (full),-0.865
+Woodlands,W10,300.0,-0.0,BINDING (full),-0.226
+Bedok,NT15,150.1,149.9,non-binding,0.0
+Bedok,NT17,300.0,-0.0,BINDING (full),-0.097
+Bedok,NT16,300.0,-0.0,BINDING (full),-0.065
+Bedok,B6T,300.0,-0.0,BINDING (full),-1.518
+Bedok,B46,300.0,-0.0,BINDING (full),-1.178
+Bedok,B24A,300.0,-0.0,BINDING (full),-0.491
+Bedok,B65,300.0,-0.0,BINDING (full),-0.025
+Jurong West,J44,300.0,-0.0,BINDING (full),-0.051
+Jurong West,J42,300.0,-0.0,BINDING (full),-0.092
+Jurong West,BL8L,300.0,-0.0,BINDING (full),-1.199
+Jurong West,J48,300.0,-0.0,BINDING (full),-0.25
+Jurong West,JS4L,300.0,-0.0,BINDING (full),-0.496
+Jurong West,TJ18,300.0,-0.0,BINDING (full),-0.14
+Jurong West,J55,35.1,264.9,non-binding,0.0
+Marine Parade,MP19,28.0,272.0,non-binding,0.0
+Marine Parade,MP20,300.0,-0.0,BINDING (full),-0.022
+Tampines,T80,300.0,-0.0,BINDING (full),-0.323
+Tampines,T18,300.0,-0.0,BINDING (full),-0.974
+Tampines,TM6,300.0,-0.0,BINDING (full),-1.075
+Tampines,T55,258.2,41.8,non-binding,0.0
+Tampines,TM25,300.0,-0.0,BINDING (full),-0.453
+Tampines,TM26,300.0,-0.0,BINDING (full),-0.304

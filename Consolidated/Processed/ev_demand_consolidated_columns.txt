@@ -1,0 +1,84 @@
+
+EV Demand Consolidated Dataset - Column Descriptions (v2)
+=========================================================
+Primary Dataset: NewRegistrationofCarsbyMake.csv
+
+TIME VARIABLES:
+- month: Year-Month in YYYY-MM format
+- year: Year extracted from month
+- month_num: Month number (1-12)
+- quarter: Quarter (1-4)
+- time_index: Sequential index from 0
+
+PRIMARY TARGET VARIABLES (for Demand Forecasting):
+- ev_new_reg: New pure electric vehicle (BEV) registrations
+- phev_new_reg: New plug-in hybrid (PHEV) registrations
+- total_plugin_new_reg: BEV + PHEV new registrations
+
+OTHER VEHICLE REGISTRATIONS:
+- hybrid_new_reg: New hybrid (HEV) registrations
+- total_electrified_new_reg: All electric powertrains (BEV + PHEV + HEV)
+- petrol_new_reg: New petrol car registrations
+- diesel_new_reg: New diesel car registrations
+- total_ice_new_reg: Total ICE (petrol + diesel)
+- others_new_reg: "Others" category (pre-2023 includes some hybrids/EVs)
+- total_new_reg: Total new car registrations
+
+MARKET SHARE METRICS:
+- ev_share_pct: BEV share of new registrations (%)
+- plugin_share_pct: Plugin (BEV+PHEV) share (%)
+- electrified_share_pct: All electrified share (%)
+- ice_share_pct: ICE share (%)
+
+CUMULATIVE STOCK (Proxy - no deregistration data):
+- ev_cumulative: Cumulative BEV registrations since 2016
+- plugin_cumulative: Cumulative plugin registrations
+- electrified_cumulative: Cumulative electrified registrations
+
+TOP EV BRAND REGISTRATIONS:
+- ev_tesla, ev_byd, ev_mercedes_benz, ev_bmw, ev_hyundai, ev_kia, ev_volvo, ev_audi
+
+COE PRICES (Key Predictors):
+- coe_cat_a: COE Category A price (cars <=1600cc/97kW) - most EVs
+- coe_cat_b: COE Category B price (cars >1600cc/97kW) - premium EVs
+- coe_cat_e: COE Category E price (open category)
+- quota_cat_a/b: Monthly COE quota for categories A/B
+- quota_cars_total: Total car quota (A + B)
+
+ELECTRICITY TARIFF:
+- electricity_tariff: Domestic electricity rate (cents/kWh)
+
+EV INCENTIVES:
+- scheme_name: Active incentive scheme name
+- ev_rebate_max: Maximum EV rebate available (VES + EEAI)
+- ves_a1_rebate: VES Band A1 rebate amount
+- arf_floor: Minimum ARF for EVs
+- road_tax_rebate_pct: Road tax rebate percentage
+
+POLICY DUMMY VARIABLES:
+- eeai_active: 1 if EEAI scheme active
+- enhanced_ves: 1 if Enhanced VES active
+- post_2021: 1 if year >= 2021 (major policy shift)
+- post_2023: 1 if year >= 2023 (data quality improvement)
+
+SEASONAL DUMMIES:
+- is_q4: 1 if Q4 (often higher sales)
+- is_jan: 1 if January (CNY period, lower sales)
+- is_feb: 1 if February (CNY period, lower sales)
+
+LAG FEATURES (for ev_new_reg):
+- ev_new_reg_lag1/2/3/6/12: Lagged values
+- ev_new_reg_ma3/6/12: Moving averages
+- ev_new_reg_yoy_growth: Year-over-year growth %
+- ev_new_reg_mom_growth: Month-over-month growth %
+
+DATA QUALITY NOTES:
+1. "Others" category (2016-2022): Contains some hybrids and EVs not properly categorized
+2. From 2023+: Electric and Petrol-Electric are properly categorized
+3. Cumulative stock is approximate (no deregistration data)
+4. For best model accuracy, focus on 2020+ data or use post_2023 dummy
+
+RECOMMENDED TARGET VARIABLES:
+1. ev_new_reg - For BEV demand forecasting
+2. total_plugin_new_reg - For total plug-in demand (BEV + PHEV)
+3. ev_share_pct - For market penetration forecasting
