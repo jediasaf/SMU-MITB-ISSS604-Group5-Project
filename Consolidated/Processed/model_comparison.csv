@@ -1,10 +1,10 @@
 Model,RMSE,Rank_RMSE,MAE,Rank_MAE,MAPE (%),Rank_MAPE
 "SARIMA(1, 1, 2)x(1, 1, 0)",261.92,1,251.34,1,16.43,2
 Holt-Winters (Additive),313.8,2,263.71,2,15.82,1
-Prophet + Regressors,348.44,3,318.46,4,19.83,5
+Prophet + Regressors,348.47,3,318.48,4,19.83,5
 Holt's Linear (Additive),363.96,4,313.42,3,19.39,3
 Holt's Damped,367.29,5,318.51,5,19.67,4
-Holt-Winters (Damped),399.56,6,347.47,6,20.08,6
+Holt-Winters (Damped),399.38,6,347.3,6,20.07,6
 "ARIMA(2, 1, 2)",453.12,7,427.86,8,25.59,8
 Naive (Last Value),454.36,8,423.5,7,25.3,7
 Simple ES,471.42,9,438.79,9,26.02,9
